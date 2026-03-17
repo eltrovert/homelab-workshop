@@ -1,3 +1,17 @@
+## Table of Contents
+- [Welcome to the Homelab Workshop](#[welcome-to-the-homelab-workshop])
+- [Prerequisites](#[prerequisites])
+- [Workshop Schedule](#[workshop-schedule])
+- [Repository Structure](#[repository-structure])
+- [Quick Start](#[quick-start])
+- [Reference Hardware & Network](#[reference-hardware-&-network])
+- [Session Documentation](#[session-documentation])
+- [Resources & References](#[resources-&-references])
+- [Getting Help](#[getting-help])
+- [Contributing](#[contributing])
+- [License](#[license])
+- [Next Steps](#[next-steps])
+
 # Homelab Workshop
 
 > Transform your home into a powerful learning lab. Build production-like infrastructure from the ground up with hands-on Proxmox, Terraform, and Docker.
