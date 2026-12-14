@@ -331,19 +331,21 @@ Note: UPS maximum output: 600W. We're never above 35% of capacity,
 ### Annual Operating Cost
 
 **Assumptions:**
-- US average: $0.12 per kWh
+- Example electricity rate: $0.12 per kWh
 - Equipment operates 365 days per year
 - Average consumption: 100W (accounting for day/night variation)
 
 ```
 Calculation:
-100W × 24 hours × 365 days = 876 kWh/year
+(100 W ÷ 1,000 W/kW) × 24 hours/day × 365 days/year = 876 kWh/year
 876 kWh × $0.12 = $105/year ≈ $9/month
 
 Compare to cloud:
   Single t3.medium AWS instance: $35/month = $420/year
   That's just ONE instance, we run 100+
 ```
+
+If you already own the hardware you plan to use, plug it into a power meter and record kWh over a representative day. Measure the same equipment you plan to leave running, including any switch or UPS whose draw you want to count. Multiply the measured daily kWh by 365 and use the electricity rate on your bill. This [plug-in meter walkthrough](https://www.ministryofgaming.com/blog/gaming-pc-electricity) shows how to take a whole-PC reading.
 
 ### Thermal Characteristics
 
